@@ -1,0 +1,1 @@
+food = 5000/=;<br> homeRent = 15000/=; <br>transport = 2000/=;<br>electrecityBill = 1520/=; <br>others = 1000/=; 
